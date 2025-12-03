@@ -1,0 +1,49 @@
+{
+  "leaderboard": [
+    {
+      "name": "qweqwe",
+      "score": 2667,
+      "accuracy": 78,
+      "words": 21,
+      "duration": 56,
+      "achievements": "Combo Novice, First Word, Combo Master, Score Hunter",
+      "date": "2025-12-01T14:41:25.000Z"
+    },
+    {
+      "name": "hola",
+      "score": 1508,
+      "accuracy": 44,
+      "words": 10,
+      "duration": 39,
+      "achievements": "Combo Novice, First Word, Combo Master, Score Hunter",
+      "date": "2025-12-02T08:03:17.578Z"
+    },
+    {
+      "name": "ga",
+      "score": 2782,
+      "accuracy": 84,
+      "words": 18,
+      "duration": 100,
+      "achievements": "Combo Novice, First Word, Combo Master, Score Hunter",
+      "date": "2025-12-02T08:10:53.245Z"
+    },
+    {
+      "name": "dits",
+      "score": 856,
+      "accuracy": 97,
+      "words": 5,
+      "duration": 37,
+      "achievements": "Combo Novice, First Word, Combo Master",
+      "date": "2025-12-02T08:43:59.402Z"
+    },
+    {
+      "name": "sd",
+      "score": 2265,
+      "accuracy": 51,
+      "words": 9,
+      "duration": 28,
+      "achievements": "First Word, Score Hunter, Combo Novice",
+      "date": "2025-12-02T09:16:07.103Z"
+    }
+  ]
+}

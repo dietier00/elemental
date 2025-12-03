@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Elemental — Home</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body >
+  <div class="dark-grid-bg"></div>
+  <div class="menu-container">
+    <h1 class="title" style="font-family: 'epic';">ELEMENTAL</h1>
+    <button class="button" id="startBtn">Start Game</button>
+    <button class="button" id="leaderBtn">Leaderboard</button>
+  </div>
+  <div class="menu-container">
+    <button class="button" id="analyticsBtn">Analytics</button>
+  </div>
+  <script>
+    /* load loader.html class after clicking "start game" */
+    document.getElementById('startBtn').addEventListener('click', function() {
+      window.location.href = 'loader.html';
+    });
+    document.getElementById('leaderBtn').addEventListener('click', function() {
+      window.location.href = 'loader2.html';
+    });
+    document.getElementById('analyticsBtn').addEventListener('click', function() {
+      window.location.href = 'loader3.html';
+    });
+  </script>
+</body>
+</html>
