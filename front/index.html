@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Elemental — Home</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body >
+  <div class="dark-grid-bg"></div>
+  <div class="menu-container">
+    <h1 class="title" style="font-family: 'space';">elEmENtaL</h1>
+    <div class="menu-buttons">
+      <div class="button-container start-container" style="position: relative;">
+      <button class="cyber-btn" id="startBtn">Start Game</button>
+      <div class="cyber-tooltip">
+        <div class="corner-tl"></div>
+        <div class="corner-tr"></div>
+        <div class="corner-bl"></div>
+        <div class="corner-br"></div>
+        <strong>Ready to play? Do you think you can beat the high score? Good luck and have fun!</strong>
+      </div>
+      </div>
+      <div class="button-container leaderboard-container" style="position: relative;">
+      <button class="cyber-btn" id="leaderBtn">Leaderboard</button>
+      <div class="cyber-tooltip">
+        <div class="corner-tl"></div>
+        <div class="corner-tr"></div>
+        <div class="corner-bl"></div>
+        <div class="corner-br"></div>
+        <strong>View the current leaderboard and see how you stack up against other players!</strong>
+      </div>
+      </div>
+      <div class="button-container analytics-container" style="position: relative;">
+      <button class="cyber-btn" id="analyticsBtn">Analytics</button>
+      <div class="cyber-tooltip">
+        <div class="corner-tl"></div>
+        <div class="corner-tr"></div>
+        <div class="corner-bl"></div>
+        <div class="corner-br"></div>
+        <strong>View detailed game statistics and analytics to improve your skills!</strong>
+      </div>
+      </div>
+    </div>
+      
+  </div>
+  <script>
+    document.getElementById('startBtn').addEventListener('click', function() {
+      window.location.href = 'loader.html';
+    });
+    document.getElementById('leaderBtn').addEventListener('click', function() {
+      window.location.href = 'loader2.html';
+    });
+    document.getElementById('analyticsBtn').addEventListener('click', function() {
+      window.location.href = 'loader3.html';
+    });
+  </script>
+</body>
+</html>

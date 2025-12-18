@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Elemental — Game</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="game-page">
+  <header id="topUI" class="game-header">
+    <div id="hpWrap" class="hp-section">
+      <div id="hpLabel" class="hp-label">HP</div>
+      <div id="hpBarWrap" class="hp-bar-container">
+        <div id="hpBar" class="hp-bar"></div>
+      </div>
+    </div>
+
+    <div id="hudCenter" class="hud-center">
+      <div id="scoreDisplay" class="stat-display">Score: <span class="stat-value">0</span></div>
+      <div id="wordsDisplay" class="stat-display">Words: <span class="stat-value">0</span></div>
+      <div id="accuracyDisplay" class="stat-display">Accuracy: <span class="stat-value">100%</span></div>
+      <div id="comboDisplay" class="stat-display">Combo: <span class="stat-value">0</span></div>
+      <div id="levelDisplay" class="stat-display">Level: <span class="stat-value">1</span></div>
+    </div>
+
+    <div id="controls" class="controls">
+      <button id="pauseBtn" class="btn btn-secondary">Pause</button>
+      <button id="backBtn" class="btn btn-primary">Home</button>
+    </div>
+  </header>
+
+  <main class="game-main">
+    <canvas id="gameCanvas" class="game-canvas"></canvas>
+  </main>
+
+  <!-- Game Over / Submit -->
+  <div id="gameOverScreen" class="modal game-over-modal">
+    <div class="modalBox game-over-box">
+      <h3 class="game-over-title">Game Over</h3>
+      <div class="final-stats">
+        <div class="final-stat"><span class="stat-label">Score:</span> <span id="finalScore" class="stat-value">0</span></div>
+        <div class="final-stat"><span class="stat-label">Accuracy:</span> <span id="finalAccuracy" class="stat-value">0</span>%</div>
+        <div class="final-stat"><span class="stat-label">Words:</span> <span id="finalWords" class="stat-value">0</span></div>
+        <div id="finalAchievements" class="achievements"></div>
+      </div>
+      <input id="usernameInput" class="username-input" placeholder="Enter username (max 32)" maxlength="32" />
+      <div class="modalButtons">
+        <button id="submitScoreBtn" class="btn btn-primary">Submit</button>
+        <button id="retryBtn" class="btn btn-secondary">Play Again</button>
+        <button id="homeBtn" class="btn btn-secondary">Home</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- tiny hidden input for mobile keyboard -->
+  <input id="mobileInput" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="off"
+         style="position:fixed;left:8px;bottom:8px;width:28px;height:28px;opacity:0;border:0;padding:0;margin:0;z-index:9999;" />
+
+  <script src="game.js"></script>
+</body>
+</html>

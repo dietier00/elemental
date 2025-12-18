@@ -1,0 +1,94 @@
+{
+  "leaderboard": [
+    {
+      "name": "qweqwe",
+      "score": 2667,
+      "accuracy": 78,
+      "words": 21,
+      "duration": 56,
+      "achievements": "Combo Novice, First Word, Combo Master, Score Hunter",
+      "date": "2025-12-01T14:41:25.000Z"
+    },
+    {
+      "name": "hola",
+      "score": 1508,
+      "accuracy": 44,
+      "words": 10,
+      "duration": 39,
+      "achievements": "Combo Novice, First Word, Combo Master, Score Hunter",
+      "date": "2025-12-02T08:03:17.578Z"
+    },
+    {
+      "name": "ga",
+      "score": 2782,
+      "accuracy": 84,
+      "words": 18,
+      "duration": 100,
+      "achievements": "Combo Novice, First Word, Combo Master, Score Hunter",
+      "date": "2025-12-02T08:10:53.245Z"
+    },
+    {
+      "name": "dits",
+      "score": 856,
+      "accuracy": 97,
+      "words": 5,
+      "duration": 37,
+      "achievements": "Combo Novice, First Word, Combo Master",
+      "date": "2025-12-02T08:43:59.402Z"
+    },
+    {
+      "name": "sd",
+      "score": 2265,
+      "accuracy": 51,
+      "words": 9,
+      "duration": 28,
+      "achievements": "First Word, Score Hunter, Combo Novice",
+      "date": "2025-12-02T09:16:07.103Z"
+    },
+    {
+      "name": "tamsiloglog",
+      "score": 2845,
+      "accuracy": 74,
+      "words": 15,
+      "duration": 91,
+      "achievements": "First Word, Score Hunter",
+      "date": "2025-12-09T07:11:20.695Z"
+    },
+    {
+      "name": "Aki",
+      "score": 7689,
+      "accuracy": 79,
+      "words": 29,
+      "duration": 79,
+      "achievements": "First Word, Score Hunter, Combo Novice",
+      "date": "2025-12-09T07:13:43.559Z"
+    },
+    {
+      "name": "tite",
+      "score": 7943,
+      "accuracy": 76,
+      "words": 32,
+      "duration": 80,
+      "achievements": "First Word, Score Hunter, Combo Novice",
+      "date": "2025-12-18T06:48:46.224Z"
+    },
+    {
+      "name": "asd",
+      "score": 12805,
+      "accuracy": 65,
+      "words": 56,
+      "duration": 167,
+      "achievements": "First Word, Score Hunter, Combo Novice",
+      "date": "2025-12-18T16:00:07.117Z"
+    },
+    {
+      "name": "D",
+      "score": 7471,
+      "accuracy": 86,
+      "words": 38,
+      "duration": 98,
+      "achievements": "First Word, Score Hunter, Combo Novice",
+      "date": "2025-12-18T22:27:59.323Z"
+    }
+  ]
+}

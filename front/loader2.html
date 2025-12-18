@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    .loader {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #000;
+        color: #fff;
+        font-size: 2em;
+        font-family: 'Arial', sans-serif;
+    }
+    </style>
+</head>
+<body>
+    <div class="loader">
+        <div data-glitch="Loading..." class="glitch">Loading...</div>
+    </div>
+    <script>
+        setTimeout(() => {
+            window.location.href = 'leaderboard.html';
+        }, 500);
+    </script>
+</body>
+</html>
